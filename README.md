@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Avesh2707/Avesh.p/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Avesh2707/Avesh.p/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/Avesh2707/Avesh.p/tree/master/0051-n-queens) |
+| [0059-spiral-matrix-ii](https://github.com/Avesh2707/Avesh.p/tree/master/0059-spiral-matrix-ii) |
 | [0075-sort-colors](https://github.com/Avesh2707/Avesh.p/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Avesh2707/Avesh.p/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Avesh2707/Avesh.p/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/Avesh2707/Avesh.p/tree/master/0059-spiral-matrix-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Avesh2707/Avesh.p/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2390-removing-stars-from-a-string](https://github.com/Avesh2707/Avesh.p/tree/master/2390-removing-stars-from-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Avesh2707/Avesh.p/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -282,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Avesh2707/Avesh.p/tree/master/0048-rotate-image) |
+| [0059-spiral-matrix-ii](https://github.com/Avesh2707/Avesh.p/tree/master/0059-spiral-matrix-ii) |
 ## Algorithm X
 |  |
 | ------- |
