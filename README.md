@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Avesh2707/Avesh.p/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Avesh2707/Avesh.p/tree/master/0090-subsets-ii) |
 | [0137-single-number-ii](https://github.com/Avesh2707/Avesh.p/tree/master/0137-single-number-ii) |
+| [0191-number-of-1-bits](https://github.com/Avesh2707/Avesh.p/tree/master/0191-number-of-1-bits) |
 | [2401-longest-nice-subarray](https://github.com/Avesh2707/Avesh.p/tree/master/2401-longest-nice-subarray) |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Avesh2707/Avesh.p/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 ## Hash Table
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Avesh2707/Avesh.p/tree/master/0004-median-of-two-sorted-arrays) |
+| [0191-number-of-1-bits](https://github.com/Avesh2707/Avesh.p/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Avesh2707/Avesh.p/tree/master/0215-kth-largest-element-in-an-array) |
 ## Heap (Priority Queue)
 |  |
