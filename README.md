@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Avesh2707/Avesh.p/tree/master/0189-rotate-array) |
 | [0343-integer-break](https://github.com/Avesh2707/Avesh.p/tree/master/0343-integer-break) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Avesh2707/Avesh.p/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0537-complex-number-multiplication](https://github.com/Avesh2707/Avesh.p/tree/master/0537-complex-number-multiplication) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Avesh2707/Avesh.p/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/Avesh2707/Avesh.p/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Avesh2707/Avesh.p/tree/master/0877-stone-game) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Avesh2707/Avesh.p/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/Avesh2707/Avesh.p/tree/master/0125-valid-palindrome) |
 | [0392-is-subsequence](https://github.com/Avesh2707/Avesh.p/tree/master/0392-is-subsequence) |
+| [0537-complex-number-multiplication](https://github.com/Avesh2707/Avesh.p/tree/master/0537-complex-number-multiplication) |
 | [0720-longest-word-in-dictionary](https://github.com/Avesh2707/Avesh.p/tree/master/0720-longest-word-in-dictionary) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Avesh2707/Avesh.p/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2390-removing-stars-from-a-string](https://github.com/Avesh2707/Avesh.p/tree/master/2390-removing-stars-from-a-string) |
@@ -191,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Avesh2707/Avesh.p/tree/master/0059-spiral-matrix-ii) |
+| [0537-complex-number-multiplication](https://github.com/Avesh2707/Avesh.p/tree/master/0537-complex-number-multiplication) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Avesh2707/Avesh.p/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2390-removing-stars-from-a-string](https://github.com/Avesh2707/Avesh.p/tree/master/2390-removing-stars-from-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Avesh2707/Avesh.p/tree/master/3069-distribute-elements-into-two-arrays-i) |
