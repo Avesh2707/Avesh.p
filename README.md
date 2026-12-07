@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/Avesh2707/Avesh.p/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Avesh2707/Avesh.p/tree/master/0877-stone-game) |
 | [0989-add-to-array-form-of-integer](https://github.com/Avesh2707/Avesh.p/tree/master/0989-add-to-array-form-of-integer) |
+| [1103-distribute-candies-to-people](https://github.com/Avesh2707/Avesh.p/tree/master/1103-distribute-candies-to-people) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Avesh2707/Avesh.p/tree/master/1248-count-number-of-nice-subarrays) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Avesh2707/Avesh.p/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Avesh2707/Avesh.p/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Avesh2707/Avesh.p/tree/master/0059-spiral-matrix-ii) |
 | [0537-complex-number-multiplication](https://github.com/Avesh2707/Avesh.p/tree/master/0537-complex-number-multiplication) |
+| [1103-distribute-candies-to-people](https://github.com/Avesh2707/Avesh.p/tree/master/1103-distribute-candies-to-people) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Avesh2707/Avesh.p/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2390-removing-stars-from-a-string](https://github.com/Avesh2707/Avesh.p/tree/master/2390-removing-stars-from-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Avesh2707/Avesh.p/tree/master/3069-distribute-elements-into-two-arrays-i) |
