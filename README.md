@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Avesh2707/Avesh.p/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/Avesh2707/Avesh.p/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Avesh2707/Avesh.p/tree/master/0189-rotate-array) |
+| [0224-basic-calculator](https://github.com/Avesh2707/Avesh.p/tree/master/0224-basic-calculator) |
 | [0343-integer-break](https://github.com/Avesh2707/Avesh.p/tree/master/0343-integer-break) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Avesh2707/Avesh.p/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0537-complex-number-multiplication](https://github.com/Avesh2707/Avesh.p/tree/master/0537-complex-number-multiplication) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Avesh2707/Avesh.p/tree/master/0014-longest-common-prefix) |
 | [0022-generate-parentheses](https://github.com/Avesh2707/Avesh.p/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/Avesh2707/Avesh.p/tree/master/0125-valid-palindrome) |
+| [0224-basic-calculator](https://github.com/Avesh2707/Avesh.p/tree/master/0224-basic-calculator) |
 | [0392-is-subsequence](https://github.com/Avesh2707/Avesh.p/tree/master/0392-is-subsequence) |
 | [0537-complex-number-multiplication](https://github.com/Avesh2707/Avesh.p/tree/master/0537-complex-number-multiplication) |
 | [0720-longest-word-in-dictionary](https://github.com/Avesh2707/Avesh.p/tree/master/0720-longest-word-in-dictionary) |
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Avesh2707/Avesh.p/tree/master/0094-binary-tree-inorder-traversal) |
+| [0224-basic-calculator](https://github.com/Avesh2707/Avesh.p/tree/master/0224-basic-calculator) |
 | [2390-removing-stars-from-a-string](https://github.com/Avesh2707/Avesh.p/tree/master/2390-removing-stars-from-a-string) |
 ## Simulation
 |  |
@@ -215,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/Avesh2707/Avesh.p/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/Avesh2707/Avesh.p/tree/master/0206-reverse-linked-list) |
+| [0224-basic-calculator](https://github.com/Avesh2707/Avesh.p/tree/master/0224-basic-calculator) |
 | [1922-count-good-numbers](https://github.com/Avesh2707/Avesh.p/tree/master/1922-count-good-numbers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Avesh2707/Avesh.p/tree/master/3483-unique-3-digit-even-numbers) |
 ## Dynamic Programming
