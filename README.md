@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/Avesh2707/Avesh.p/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/Avesh2707/Avesh.p/tree/master/0118-pascals-triangle) |
 | [0137-single-number-ii](https://github.com/Avesh2707/Avesh.p/tree/master/0137-single-number-ii) |
+| [0139-word-break](https://github.com/Avesh2707/Avesh.p/tree/master/0139-word-break) |
 | [0189-rotate-array](https://github.com/Avesh2707/Avesh.p/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Avesh2707/Avesh.p/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/Avesh2707/Avesh.p/tree/master/0216-combination-sum-iii) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Avesh2707/Avesh.p/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Avesh2707/Avesh.p/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/Avesh2707/Avesh.p/tree/master/0125-valid-palindrome) |
+| [0139-word-break](https://github.com/Avesh2707/Avesh.p/tree/master/0139-word-break) |
 | [0224-basic-calculator](https://github.com/Avesh2707/Avesh.p/tree/master/0224-basic-calculator) |
 | [0392-is-subsequence](https://github.com/Avesh2707/Avesh.p/tree/master/0392-is-subsequence) |
 | [0537-complex-number-multiplication](https://github.com/Avesh2707/Avesh.p/tree/master/0537-complex-number-multiplication) |
@@ -167,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Avesh2707/Avesh.p/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/Avesh2707/Avesh.p/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Avesh2707/Avesh.p/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0139-word-break](https://github.com/Avesh2707/Avesh.p/tree/master/0139-word-break) |
 | [0219-contains-duplicate-ii](https://github.com/Avesh2707/Avesh.p/tree/master/0219-contains-duplicate-ii) |
 | [0720-longest-word-in-dictionary](https://github.com/Avesh2707/Avesh.p/tree/master/0720-longest-word-in-dictionary) |
 | [0904-fruit-into-baskets](https://github.com/Avesh2707/Avesh.p/tree/master/0904-fruit-into-baskets) |
@@ -243,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Avesh2707/Avesh.p/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/Avesh2707/Avesh.p/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Avesh2707/Avesh.p/tree/master/0118-pascals-triangle) |
+| [0139-word-break](https://github.com/Avesh2707/Avesh.p/tree/master/0139-word-break) |
 | [0343-integer-break](https://github.com/Avesh2707/Avesh.p/tree/master/0343-integer-break) |
 | [0392-is-subsequence](https://github.com/Avesh2707/Avesh.p/tree/master/0392-is-subsequence) |
 | [0518-coin-change-ii](https://github.com/Avesh2707/Avesh.p/tree/master/0518-coin-change-ii) |
@@ -267,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Avesh2707/Avesh.p/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/Avesh2707/Avesh.p/tree/master/0139-word-break) |
 | [0720-longest-word-in-dictionary](https://github.com/Avesh2707/Avesh.p/tree/master/0720-longest-word-in-dictionary) |
 ## Counting Sort
 |  |
@@ -369,8 +374,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Avesh2707/Avesh.p/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/Avesh2707/Avesh.p/tree/master/0139-word-break) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Avesh2707/Avesh.p/tree/master/2104-sum-of-subarray-ranges) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Avesh2707/Avesh.p/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
