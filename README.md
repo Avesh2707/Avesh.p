@@ -323,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Avesh2707/Avesh.p/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Avesh2707/Avesh.p/tree/master/0033-search-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/Avesh2707/Avesh.p/tree/master/0278-first-bad-version) |
 | [0658-find-k-closest-elements](https://github.com/Avesh2707/Avesh.p/tree/master/0658-find-k-closest-elements) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Avesh2707/Avesh.p/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 ## Linked List
@@ -387,4 +388,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Avesh2707/Avesh.p/tree/master/0139-word-break) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Avesh2707/Avesh.p/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
